@@ -1,0 +1,12 @@
+{"timestamp":"2026-04-17T14:15:35.263Z","type":"tmux_hook","mode":null,"reason":"mode_not_allowed","turn_id":"019d9bc6-acf7-7d20-9050-d80fd0f79ad2","thread_id":"019d9bc5-f623-7892-8a11-5fa262e08318","target":{"type":"pane","value":"%0"},"dry_run":false,"sent":false,"event":"injection_skipped"}
+{"timestamp":"2026-04-17T14:15:35.309Z","type":"auto_nudge_skipped","reason":"unmanaged_session"}
+{"timestamp":"2026-04-17T14:22:31.720Z","type":"tmux_hook","mode":null,"reason":"mode_not_allowed","turn_id":"019d9bd1-5143-7b22-b757-caaf9e9b7469","thread_id":"019d9bcf-cdb0-74b2-b72b-8df957881136","target":{"type":"pane","value":"%0"},"dry_run":false,"sent":false,"event":"injection_skipped"}
+{"timestamp":"2026-04-17T14:22:31.764Z","type":"auto_nudge_skipped","reason":"unmanaged_session"}
+{"timestamp":"2026-04-17T14:34:00.294Z","type":"tmux_hook","mode":null,"reason":"mode_not_allowed","turn_id":"019d9bdb-0c0d-7611-91ae-2d6e75a04010","thread_id":"019d9bda-c2d5-7a52-b0c8-ae0c77af6145","target":{"type":"pane","value":"%0"},"dry_run":false,"sent":false,"event":"injection_skipped"}
+{"timestamp":"2026-04-17T14:34:00.337Z","type":"auto_nudge_skipped","reason":"unmanaged_session"}
+{"timestamp":"2026-04-17T14:43:27.312Z","type":"tmux_hook","mode":null,"reason":"mode_not_allowed","turn_id":"019d9be2-7ce9-74a2-91c6-86f713decfee","thread_id":"019d9be2-5863-72c1-bc8b-d30a04748f32","target":{"type":"pane","value":"%0"},"dry_run":false,"sent":false,"event":"injection_skipped"}
+{"timestamp":"2026-04-17T14:43:27.356Z","type":"auto_nudge_skipped","reason":"unmanaged_session"}
+{"timestamp":"2026-04-17T15:04:23.384Z","type":"tmux_hook","mode":null,"reason":"mode_not_allowed","turn_id":"019d9bef-5eab-7671-87d1-641326f7ce15","thread_id":"019d9be2-5863-72c1-bc8b-d30a04748f32","target":{"type":"pane","value":"%0"},"dry_run":false,"sent":false,"event":"injection_skipped"}
+{"timestamp":"2026-04-17T15:04:23.428Z","type":"auto_nudge_skipped","reason":"unmanaged_session"}
+{"timestamp":"2026-04-17T15:17:40.540Z","type":"tmux_hook","mode":null,"reason":"mode_not_allowed","turn_id":"019d9bff-8b44-7992-a210-d8211ec2590c","thread_id":"019d9be2-5863-72c1-bc8b-d30a04748f32","target":{"type":"pane","value":"%0"},"dry_run":false,"sent":false,"event":"injection_skipped"}
+{"timestamp":"2026-04-17T15:17:40.584Z","type":"auto_nudge_skipped","reason":"unmanaged_session"}

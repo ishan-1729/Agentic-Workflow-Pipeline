@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "active": false,
+  "skill": "analyze",
+  "keyword": "analyze",
+  "phase": "planning",
+  "activated_at": "2026-04-17T14:40:05.057Z",
+  "updated_at": "2026-04-17T14:40:05.057Z",
+  "source": "keyword-detector",
+  "session_id": "019d9be2-5863-72c1-bc8b-d30a04748f32",
+  "turn_id": "019d9be2-7ce9-74a2-91c6-86f713decfee",
+  "active_skills": [
+    {
+      "skill": "analyze",
+      "phase": "planning",
+      "active": true,
+      "activated_at": "2026-04-17T14:40:05.057Z",
+      "updated_at": "2026-04-17T14:40:05.057Z",
+      "session_id": "019d9be2-5863-72c1-bc8b-d30a04748f32",
+      "turn_id": "019d9be2-7ce9-74a2-91c6-86f713decfee"
+    }
+  ],
+  "current_phase": "complete",
+  "completed_at": "2026-04-17T14:42:00Z",
+  "task_description": "Analyze only the skills_extensions category in reports/db_research_summary.md.",
+  "result": "Completed skills_extensions-only report analysis."
+}

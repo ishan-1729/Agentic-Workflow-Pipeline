@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "active": true,
+  "skill": "cancel",
+  "keyword": "stop",
+  "phase": "planning",
+  "activated_at": "2026-04-15T07:29:13.948Z",
+  "updated_at": "2026-04-15T07:34:58.321Z",
+  "source": "keyword-detector",
+  "session_id": "019d7ef1-bba6-74f3-98bf-bad098ef881b",
+  "thread_id": "019d7ef1-bba6-74f3-98bf-bad098ef881b",
+  "turn_id": "019d900b-4c2a-71f2-b5c1-77ccf6c4c594",
+  "active_skills": [
+    {
+      "skill": "cancel",
+      "phase": "planning",
+      "active": true,
+      "activated_at": "2026-04-15T07:29:13.948Z",
+      "updated_at": "2026-04-15T07:34:58.321Z",
+      "session_id": "019d7ef1-bba6-74f3-98bf-bad098ef881b",
+      "thread_id": "019d7ef1-bba6-74f3-98bf-bad098ef881b",
+      "turn_id": "019d900b-4c2a-71f2-b5c1-77ccf6c4c594"
+    }
+  ],
+  "iteration": 6,
+  "last_turn_at": "2026-04-16T15:18:17.449Z"
+}

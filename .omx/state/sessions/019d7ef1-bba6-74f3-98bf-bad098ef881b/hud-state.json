@@ -1,0 +1,6 @@
+{
+  "last_turn_at": "2026-04-16T15:18:17.457Z",
+  "turn_count": 28,
+  "last_progress_at": "2026-04-16T15:18:17.457Z",
+  "last_agent_output": "Implemented workflow extraction from top-ranked semantic documents.\n\nAdded:\n- `extract-top-workflows"
+}

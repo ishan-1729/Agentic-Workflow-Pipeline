@@ -1,0 +1,20 @@
+[project]
+name = "ai-link-ingestor"
+version = "0.1.0"
+description = "Import and deduplicate links from exported WhatsApp JSONL data."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "certifi>=2026.2.25",
+    "scrapling[fetchers]>=0.4.5",
+]
+
+[project.scripts]
+ai-link-ingestor = "ai_link_ingestor.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
